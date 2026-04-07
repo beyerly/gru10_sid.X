@@ -1,0 +1,375 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F1619 ]
+[d frameptr 6 ]
+"67 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[e E9919 SID_State `uc
+Cmd 0
+ReceiveAddress 1
+ReceiveSingleData 2
+SendSingleData 3
+WaitForDataTaken 4
+]
+"5 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+[v i1___lldiv __lldiv `(ul  1 e 4 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+[v i1___bmul __bmul `(uc  1 e 1 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"75 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[v _set_frequency set_frequency `(v  1 e 1 0 ]
+[v i1_set_frequency set_frequency `(v  1 e 1 0 ]
+"87
+[v _set_volume set_volume `(v  1 e 1 0 ]
+[v i1_set_volume set_volume `(v  1 e 1 0 ]
+"106
+[v _ISR ISR `II(v  1 e 1 0 ]
+"225
+[v __INTERRUPT_Initialize _INTERRUPT_Initialize `(v  1 e 1 0 ]
+"231
+[v _main main `(i  1 e 2 0 ]
+"26 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/peripheral/src/dac1.c
+[v _DAC1_Initialize DAC1_Initialize `(v  1 e 1 0 ]
+"39 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/clock.c
+[v _CLOCK_Initialize CLOCK_Initialize `(v  1 e 1 0 ]
+"62 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/interrupt.c
+[v _INT_CallBack INT_CallBack `(v  1 e 1 0 ]
+"71
+[v _INT_SetInterruptHandler INT_SetInterruptHandler `(v  1 e 1 0 ]
+"75
+[v _INT_DefaultInterruptHandler INT_DefaultInterruptHandler `(v  1 e 1 0 ]
+"39 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/pins.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"129
+[v _IO_RA4_ISR IO_RA4_ISR `(v  1 e 1 0 ]
+"144
+[v _IO_RA4_SetInterruptHandler IO_RA4_SetInterruptHandler `(v  1 e 1 0 ]
+"151
+[v _IO_RA4_DefaultInterruptHandler IO_RA4_DefaultInterruptHandler `(v  1 e 1 0 ]
+"75 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/timer/src/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+"114
+[v _TMR0_Reload TMR0_Reload `(v  1 e 1 0 ]
+"158
+[v _TMR0_DefaultOverflowCallback TMR0_DefaultOverflowCallback `(v  1 s 1 TMR0_DefaultOverflowCallback ]
+[s S102 . 1 `uc 1 IOCIF 1 0 :1:0 
+`uc 1 INTF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 IOCIE 1 0 :1:3 
+`uc 1 INTE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"374 C:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC12-16F1xxx_DFP/1.7.242/xc8\pic\include\proc/pic16f1619.h
+[s S111 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 T0IE 1 0 :1:5 
+]
+[u S116 . 1 `S102 1 . 1 0 `S111 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES116  1 e 1 @11 ]
+[s S362 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+]
+"444
+[u S369 . 1 `S362 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES369  1 e 1 @12 ]
+"518
+[v _PORTC PORTC `VEuc  1 e 1 @14 ]
+"868
+[v _TMR0 TMR0 `VEuc  1 e 1 @21 ]
+"1614
+[v _TRISA TRISA `VEuc  1 e 1 @140 ]
+[s S397 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+]
+"1629
+[u S404 . 1 `S397 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES404  1 e 1 @140 ]
+"1664
+[v _TRISB TRISB `VEuc  1 e 1 @141 ]
+"1703
+[v _TRISC TRISC `VEuc  1 e 1 @142 ]
+[s S42 . 1 `uc 1 PS 1 0 :3:0 
+`uc 1 PSA 1 0 :1:3 
+`uc 1 TMR0SE 1 0 :1:4 
+`uc 1 TMR0CS 1 0 :1:5 
+`uc 1 INTEDG 1 0 :1:6 
+`uc 1 nWPUEN 1 0 :1:7 
+]
+"2076
+[s S49 . 1 `uc 1 PS0 1 0 :1:0 
+`uc 1 PS1 1 0 :1:1 
+`uc 1 PS2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 T0SE 1 0 :1:4 
+`uc 1 T0CS 1 0 :1:5 
+]
+[u S56 . 1 `S42 1 . 1 0 `S49 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES56  1 e 1 @149 ]
+"2198
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @152 ]
+"2256
+[v _OSCCON OSCCON `VEuc  1 e 1 @153 ]
+"2631
+[v _LATA LATA `VEuc  1 e 1 @268 ]
+"2681
+[v _LATB LATB `VEuc  1 e 1 @269 ]
+"2720
+[v _LATC LATC `VEuc  1 e 1 @270 ]
+"3056
+[v _BORCON BORCON `VEuc  1 e 1 @278 ]
+"3165
+[v _DAC1CON0 DAC1CON0 `VEuc  1 e 1 @280 ]
+"3215
+[v _DAC1CON1 DAC1CON1 `VEuc  1 e 1 @281 ]
+"3331
+[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
+[s S414 . 1 `uc 1 ANSA0 1 0 :1:0 
+`uc 1 ANSA1 1 0 :1:1 
+`uc 1 ANSA2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 ANSA4 1 0 :1:4 
+]
+"3348
+[s S420 . 1 `uc 1 ANSELA 1 0 :6:0 
+]
+[u S422 . 1 `S414 1 . 1 0 `S420 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES422  1 e 1 @396 ]
+"3378
+[v _ANSELB ANSELB `VEuc  1 e 1 @397 ]
+"3417
+[v _ANSELC ANSELC `VEuc  1 e 1 @398 ]
+"4514
+[v _WPUA WPUA `VEuc  1 e 1 @524 ]
+"4572
+[v _WPUB WPUB `VEuc  1 e 1 @525 ]
+"4611
+[v _WPUC WPUC `VEuc  1 e 1 @526 ]
+"6079
+[v _ODCONA ODCONA `VEuc  1 e 1 @652 ]
+"6124
+[v _ODCONB ODCONB `VEuc  1 e 1 @653 ]
+"6163
+[v _ODCONC ODCONC `VEuc  1 e 1 @654 ]
+"6779
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @780 ]
+"6824
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @781 ]
+"6863
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @782 ]
+"6925
+[v _INLVLA INLVLA `VEuc  1 e 1 @908 ]
+"6975
+[v _INLVLB INLVLB `VEuc  1 e 1 @909 ]
+"7014
+[v _INLVLC INLVLC `VEuc  1 e 1 @910 ]
+"7076
+[v _IOCAP IOCAP `VEuc  1 e 1 @913 ]
+"7134
+[v _IOCAN IOCAN `VEuc  1 e 1 @914 ]
+"7192
+[v _IOCAF IOCAF `VEuc  1 e 1 @915 ]
+[s S134 . 1 `uc 1 IOCAF0 1 0 :1:0 
+`uc 1 IOCAF1 1 0 :1:1 
+`uc 1 IOCAF2 1 0 :1:2 
+`uc 1 IOCAF3 1 0 :1:3 
+`uc 1 IOCAF4 1 0 :1:4 
+`uc 1 IOCAF5 1 0 :1:5 
+]
+"7210
+[s S141 . 1 `uc 1 IOCAF 1 0 :6:0 
+]
+[u S143 . 1 `S134 1 . 1 0 `S141 1 . 1 0 ]
+[v _IOCAFbits IOCAFbits `VES143  1 e 1 @915 ]
+"7250
+[v _IOCBP IOCBP `VEuc  1 e 1 @916 ]
+"7289
+[v _IOCBN IOCBN `VEuc  1 e 1 @917 ]
+"7328
+[v _IOCBF IOCBF `VEuc  1 e 1 @918 ]
+"7367
+[v _IOCCP IOCCP `VEuc  1 e 1 @919 ]
+"7429
+[v _IOCCN IOCCN `VEuc  1 e 1 @920 ]
+"7491
+[v _IOCCF IOCCF `VEuc  1 e 1 @921 ]
+[s S331 . 5 `us 1 phase_accumulator 2 0 `us 1 phase_increment 2 2 `uc 1 volume 1 4 ]
+"48 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[v _waves waves `VE[1]S331  1 e 5 0 ]
+"50
+[v _sine_wave_table sine_wave_table `DC[256]uc  1 e 256 0 ]
+"55
+[v _freq_lookup freq_lookup `DC[8]us  1 e 16 0 ]
+"67
+[v _state state `E9919  1 e 1 0 ]
+"103
+[v _data data `uc  1 e 1 0 ]
+"104
+[v _address address `uc  1 e 1 0 ]
+"38 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/interrupt.c
+[v _INT_InterruptHandler INT_InterruptHandler `*.37(v  1 e 2 0 ]
+"37 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/pins.c
+[v _IO_RA4_InterruptHandler IO_RA4_InterruptHandler `*.37(v  1 e 2 0 ]
+"71 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/timer/src/tmr0.c
+[v _periodCount periodCount `VEuc  1 s 1 periodCount ]
+"72
+[v _TMR0_OverflowCallback TMR0_OverflowCallback `*.37(v  1 s 2 TMR0_OverflowCallback ]
+"231 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[v _main main `(i  1 e 2 0 ]
+{
+"259
+} 0
+"87
+[v _set_volume set_volume `(v  1 e 1 0 ]
+{
+[v set_volume@voice_index voice_index `uc  1 p 1 wreg ]
+[v set_volume@voice_index voice_index `uc  1 p 1 wreg ]
+[v set_volume@vol vol `uc  1 p 1 21 ]
+[v set_volume@voice_index voice_index `uc  1 p 1 22 ]
+"90
+} 0
+"75
+[v _set_frequency set_frequency `(v  1 e 1 0 ]
+{
+[v set_frequency@voice_index voice_index `uc  1 p 1 wreg ]
+"80
+[v set_frequency@increment increment `ul  1 a 4 37 ]
+"75
+[v set_frequency@voice_index voice_index `uc  1 p 1 wreg ]
+[v set_frequency@freq_hz freq_hz `us  1 p 2 31 ]
+[v set_frequency@voice_index voice_index `uc  1 p 1 41 ]
+"85
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"10
+[v ___lldiv@quotient quotient `ul  1 a 4 26 ]
+"11
+[v ___lldiv@counter counter `uc  1 a 1 30 ]
+"5
+[v ___lldiv@divisor divisor `ul  1 p 4 18 ]
+[v ___lldiv@dividend dividend `ul  1 p 4 22 ]
+"30
+} 0
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+{
+[v ___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+"6
+[v ___bmul@product product `uc  1 a 1 19 ]
+"4
+[v ___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+[v ___bmul@multiplicand multiplicand `uc  1 p 1 18 ]
+"6
+[v ___bmul@multiplier multiplier `uc  1 p 1 20 ]
+"51
+} 0
+"225 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[v __INTERRUPT_Initialize _INTERRUPT_Initialize `(v  1 e 1 0 ]
+{
+"229
+} 0
+"75 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/timer/src/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+{
+"88
+} 0
+"39 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/pins.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"115
+} 0
+"144
+[v _IO_RA4_SetInterruptHandler IO_RA4_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IO_RA4_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 18 ]
+"146
+} 0
+"26 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/peripheral/src/dac1.c
+[v _DAC1_Initialize DAC1_Initialize `(v  1 e 1 0 ]
+{
+"31
+} 0
+"39 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/system/src/clock.c
+[v _CLOCK_Initialize CLOCK_Initialize `(v  1 e 1 0 ]
+{
+"47
+} 0
+"106 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\main.c
+[v _ISR ISR `II(v  1 e 1 0 ]
+{
+"112
+[v ISR@total_sample total_sample `us  1 a 2 14 ]
+"132
+[v ISR@final_output final_output `uc  1 a 1 17 ]
+"113
+[v ISR@table_index table_index `uc  1 a 1 16 ]
+"223
+} 0
+"87
+[v i1_set_volume set_volume `(v  1 e 1 0 ]
+{
+[v i1set_volume@voice_index voice_index `uc  1 p 1 wreg ]
+[v i1set_volume@voice_index voice_index `uc  1 p 1 wreg ]
+[v i1set_volume@vol vol `uc  1 p 1 3 ]
+[v i1set_volume@voice_index voice_index `uc  1 p 1 4 ]
+"90
+} 0
+"75
+[v i1_set_frequency set_frequency `(v  1 e 1 0 ]
+{
+[v i1set_frequency@voice_index voice_index `uc  1 p 1 wreg ]
+"80
+[v i1set_frequency@increment increment `ul  1 a 4 6 ]
+"75
+[v i1set_frequency@voice_index voice_index `uc  1 p 1 wreg ]
+[v i1set_frequency@freq_hz freq_hz `us  1 p 2 0 ]
+[v i1set_frequency@voice_index voice_index `uc  1 p 1 10 ]
+"85
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\__lldiv.c
+[v i1___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"10
+[v i1___lldiv@quotient quotient `ul  1 a 4 8 ]
+"11
+[v i1___lldiv@counter counter `uc  1 a 1 12 ]
+"5
+[v i1___lldiv@divisor divisor `ul  1 p 4 0 ]
+[v i1___lldiv@dividend dividend `ul  1 p 4 4 ]
+"30
+} 0
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8.c
+[v i1___bmul __bmul `(uc  1 e 1 0 ]
+{
+[v i1___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+"6
+[v i1___bmul@product product `uc  1 a 1 1 ]
+"4
+[v i1___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+[v i1___bmul@multiplicand multiplicand `uc  1 p 1 0 ]
+"6
+[v i1___bmul@multiplier multiplier `uc  1 p 1 2 ]
+"51
+} 0
+"114 C:\Users\rober\Google Drive\MPLABXProjects\gru10_sid.X\mcc_generated_files/timer/src/tmr0.c
+[v _TMR0_Reload TMR0_Reload `(v  1 e 1 0 ]
+{
+"117
+} 0
